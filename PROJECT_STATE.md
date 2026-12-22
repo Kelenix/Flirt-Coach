@@ -88,7 +88,7 @@ de génération (l'IA exige le réseau).
 
 - **App** : Flutter, architecture feature-first en couches (présentation → application/Riverpod
   → domaine → données), go_router, freezed, l10n ARB.
-- **Design** : kit de marque néon (`Kit di brand Flirt Coach in stile neon.png`, ADR-010) —
+- **Design** : kit de marque néon (`docs/design/kit-de-marque-neon.png`, ADR-010) —
   couleurs, Poppins/Inter, écrans de référence.
 - **Environnement de dev** : Supabase local sous Docker (`supabase start`, ADR-009) ; cloud
   uniquement à la publication.
