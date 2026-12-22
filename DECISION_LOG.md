@@ -768,7 +768,7 @@
 
 - **Date** : 2026-11-18
 - **Statut** : Accepté (demande utilisateur)
-- **Contexte** : `Kit di brand Flirt Coach in stile neon.png` (racine du projet) fait foi pour
+- **Contexte** : `docs/design/kit-de-marque-neon.png` fait foi pour
   toute l'interface.
 - **Décision** : nom **Flirt Coach**, sous-titre « Coach de drague et messages ». Couleurs :
   primaire `#FF4D79` (actions/CTA), secondaire `#9B5CFF` (accents, icônes), fond principal
